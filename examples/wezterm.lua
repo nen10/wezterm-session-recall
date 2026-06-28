@@ -25,9 +25,9 @@ session_recall.apply_to_config(config, {
   -- spawn_args = { '/bin/zsh', '-l' },
 
   keys = {
-    save = { key = 'S', mods = 'CTRL|SHIFT|ALT' },
-    restore = { key = 'R', mods = 'CTRL|SHIFT|ALT' },
-    save_and_quit = { key = 'Q', mods = 'CTRL|SHIFT|ALT' },
+    save = { key = 's', mods = 'CTRL|SHIFT|ALT' },
+    restore = { key = 'r', mods = 'CTRL|SHIFT|ALT' },
+    save_and_quit = { key = 'q', mods = 'CTRL|SHIFT|ALT' },
   },
 })
 
